@@ -1,4 +1,4 @@
-# 💫 About Me:
+    # 💫 About Me:
 Hi, I’m Saniya!<br><br>🎓 B.Tech student in Artificial Intelligence & Machine Learning | Graduation: 2029<br><br>💻 Interested in Programming, AI/ML, Data Science, and Software Development.<br><br>🚀 Currently improving my skills in Java, JavaScript, HTML, CSS, Data Structures & Algorithms, and MongoDB.<br><br>📚 I enjoy learning new technologies, building projects, and solving programming problems.<br><br>🌱 Currently exploring AI/ML and working on strengthening my development and problem-solving skills.<br><br>🔗 Always learning. Always building. Always growing.
 
 
